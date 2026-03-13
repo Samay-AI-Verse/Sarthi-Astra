@@ -2,13 +2,15 @@
 
 <div align="center">
 
-**Secure AI Knowledge & Decision-Support System for Government & Mission-Critical Operations**
+**The Ultimate Secure AI Knowledge & Decision-Support Ecosystem**
 
-[![Status](https://img.shields.io/badge/Status-85%25%20Complete-blue.svg)](https://github.com/yourusername/sarthi-astra)
-[![Security](https://img.shields.io/badge/Security-Government%20Grade-green.svg)](https://github.com/yourusername/sarthi-astra)
-[![License](https://img.shields.io/badge/License-Proprietary-red.svg)](LICENSE)
+*Empowering Government & Mission-Critical Operations with Responsible AI*
 
-[Features](#-key-features) • [Architecture](#-architecture) • [Installation](#-installation) • [Usage](#-usage) • [Security](#-security) • [Roadmap](#-roadmap)
+[![Status](https://img.shields.io/badge/Status-Development--85%25-blue.svg?style=for-the-badge)](https://github.com/yourusername/sarthi-astra)
+[![Security](https://img.shields.io/badge/Security-Government%20Grade-green.svg?style=for-the-badge)](https://github.com/yourusername/sarthi-astra)
+[![AI](https://img.shields.io/badge/AI-Gemini%20RAG-orange.svg?style=for-the-badge)](https://github.com/yourusername/sarthi-astra)
+
+[Overview](#-overview) • [The Goal](#-our-actual-goal) • [Key Features](#-key-features) • [Architecture](#-project-architecture) • [Structure](#-backend--frontend-structure) • [Installation](#-quick-start)
 
 </div>
 
@@ -16,409 +18,101 @@
 
 ## 📋 Overview
 
-**Sarthi Astra** is an end-to-end secure AI knowledge and decision-support system designed specifically for government operations and infrastructure environments such as MERA stations, where **data confidentiality**, **authentication**, and **controlled access** are paramount.
+**Sarthi Astra** is a sophisticated, end-to-end secure AI ecosystem designed for high-stakes environments. It bridges the gap between massive document repositories and actionable intelligence, specifically tailored for government infrastructure and restricted network environments (like MERA stations).
 
-Built on a **Retrieval-Augmented Generation (RAG)** architecture, Sarthi Astra operates entirely on authorized internal documents, ensuring **zero data leakage** and complete control over sensitive information. This system is engineered for real-world usability, security-first design, and responsible AI adoption.
-
-### 🎯 Mission Statement
-
-To provide government agencies and critical infrastructure operators with a secure, intelligent assistant that enhances decision-making capabilities while maintaining the highest standards of data security and privacy.
+At its core, it leverages **Retrieval-Augmented Generation (RAG)** to provide precise, context-aware answers derived exclusively from authorized internal data, ensuring zero leakage and maximum confidentiality.
 
 ---
 
-## 🔐 What Makes Sarthi Astra Different
+## 🎯 Our Actual Goal
 
-### Security-First Design
-- **End-to-End Encryption**: All data handling is encrypted from source to destination
-- **Google OAuth 2.0 Authentication**: Secure user access with enterprise-grade authentication
-- **JWT-Based Authorization**: Token-based access control for API endpoints
-- **Zero Data Leakage**: All processing happens on authorized internal documents only
-- **Role-Based Access Control (RBAC)**: Granular permissions for different user roles
+The mission of Sarthi Astra is to revolutionize how government agencies interact with their data.
 
-### Government-Grade Features
-- **Restricted Environment Ready**: Designed for air-gapped and restricted network environments
-- **Audit Trails**: Complete logging of all user activities and system operations
-- **Compliance Ready**: Built with government compliance standards in mind
-- **Multi-Language Support**: Interface and AI responses in English, Hindi, Marathi, and Malayalam
-- **Offline Capability**: Core functions work without internet connectivity
+**Our primary objectives are:**
+1.  **Eliminate Information Silos**: Transform static documents into a dynamic, searchable, and intelligent knowledge base.
+2.  **Accelerate Decision Making**: Provide officials with instant, data-backed summaries, risk assessments, and SOPs.
+3.  **Ensure Sovereignty**: Build an AI system that respects data boundaries, working entirely within authorized "Vaults" without exposing sensitive information to public models.
+4.  **Enhance Collaboration**: Create "TeamSpaces" where departments can securely share intelligence and collaborate in real-time.
 
-### Advanced AI Capabilities
-- **RAG Architecture**: Retrieval-Augmented Generation for accurate, context-aware responses
-- **Multi-Format Document Support**: PDF, DOCX, TXT, Markdown, Audio (MP3, MP4)
-- **Intelligent Report Generation**: Automated creation of executive briefs, safety protocols, budget reports, and more
-- **Real-Time Collaboration**: TeamSpaces for secure group collaboration
-- **Smart Document Analysis**: Automatic summarization and key information extraction
+---
+
+## 🏗️ Project Architecture
+
+Sarthi Astra is built on a modern, decoupled architecture designed for scale and security.
+
+### 🧠 The AI Engine (RAG Pipeline)
+- **Document Ingestion**: Multi-format support (PDF, DOCX, TXT, Audio/Video).
+- **Processing**: Intelligent chunking and semantic embedding.
+- **Vector Storage**: **ChromaDB** for lightning-fast similarity search.
+- **Generation**: **Google Gemini Pro** for high-reasoning response generation.
+
+### 💻 Technology Stack
+- **Backend**: Python, FastAPI, LangChain, JWT Authentication.
+- **Frontend**: HTML5, Modern CSS, Vanilla JS, Three.js (3D Graphics).
+- **Communication**: WebSockets for real-time chat and processing updates.
+- **Auth**: Google OAuth 2.0 & Secure JWT tokens.
+
+---
+
+## 📂 Backend & Frontend Structure
+
+The project is organized into a modular structure to separate concerns and facilitate development.
+
+```text
+sarthi-astra/
+├── backend/                # FastAPI Application (Logic & AI)
+│   ├── api/                # API Endpoints (Auth, Notebooks, Chat)
+│   ├── core/               # AI Engine & RAG Logic (LangChain)
+│   ├── db/                 # Vector DB (ChromaDB) & Cache
+│   ├── models/             # Data Models & Schemas
+│   ├── main.py             # Entry point
+│   └── requirements.txt    # Python dependencies
+├── frontend/               # Client-side Application (UI/UX)
+│   ├── css/                # Modern Styles & Themes
+│   ├── js/                 # Interaction & WebSocket Logic
+│   ├── images/             # Assets & Logos
+│   ├── videos/             # 3D Backgrounds & Intros
+│   ├── index.html          # Dashboard (Spaces)
+│   └── document.html       # The main Workspace/Chat UI
+├── README.md               # You are here
+└── logotest.html           # Logo testing utility
+```
 
 ---
 
 ## ✨ Key Features
 
-### 🤖 AI-Powered Knowledge Management
-- **Intelligent Q&A**: Ask questions about uploaded documents and receive accurate, contextual answers
-- **Document Summarization**: Automatic generation of concise summaries from lengthy documents
-- **Multi-Document Search**: Search across multiple documents simultaneously
-- **Semantic Understanding**: Advanced NLP for understanding context and intent
-
-### 📊 Intelligence Reporting
-Generate professional reports in multiple formats:
-- **Executive Brief**: High-level summaries for decision-makers
-- **Strategic Design & Decisions**: Data-driven design options and recommendations
-- **Project Roadmap**: Phased timelines with milestones and delivery dates
-- **Safety & Operations Protocol**: Hazard analysis and SOPs
-- **Resource & Budget Analysis**: Cost estimates and resource allocation
-- **Citizen Impact Assessment**: Public benefits and social impact analysis
-
-### 👥 Collaboration Tools
-- **TeamSpaces**: Secure spaces for departmental collaboration
-- **Real-Time Chat**: Encrypted messaging between team members
-- **Group Management**: Create and manage project groups
-- **Document Sharing**: Controlled sharing with granular permissions
-- **Notification System**: Stay updated on important activities
-
-### 🎨 Modern User Experience
-- **Intuitive Interface**: Clean, modern design with dark/light mode support
-- **Responsive Design**: Works seamlessly on desktop, tablet, and mobile devices
-- **Interactive 3D Background**: Engaging visual experience with Three.js
-- **Quick Notes**: Built-in note-taking for important insights
-- **Chat History**: Access previous conversations and analyses
+- **🛡️ Secure Vaults**: Organize documents into private, encrypted "Spaces".
+- **🤖 Intelligence Reports**: Generate Executive Briefs, Safety Protocols, and Budgets with one click.
+- **👥 TeamSpaces**: Department-level collaboration with granular access control.
+- **⚡ Real-time Processing**: Interactive status updates for file indexing and AI analysis.
+- **🌍 Multi-lingual**: Full support for English, Hindi, Marathi, and Malayalam.
+- **🎨 Immersive UX**: A beautiful, theme-aware interface with interactive 3D visualizations.
 
 ---
 
-## 🏗️ Architecture
+## 🚀 Quick Start
 
-### Technology Stack
-
-#### Backend
-- **Framework**: FastAPI (Python)
-- **AI/ML**: 
-  - LangChain for RAG pipeline
-  - ChromaDB for vector storage
-  - Google Gemini for embeddings and generation
-- **Authentication**: Google OAuth 2.0 + JWT
-- **Database**: ChromaDB (vector database)
-- **Caching**: Custom embedding cache for performance
-
-#### Frontend
-- **Core**: HTML5, CSS3, Vanilla JavaScript
-- **3D Graphics**: Three.js for interactive backgrounds
-- **Markdown Rendering**: Marked.js
-- **Code Highlighting**: Highlight.js
-- **Math Rendering**: KaTeX
-- **Icons**: Font Awesome 6
-
-#### Security
-- **Encryption**: End-to-end encryption for all data transfers
-- **Authentication**: Google OAuth 2.0
-- **Authorization**: JWT tokens with expiration
-- **Environment Variables**: Secure configuration management
-- **CORS**: Configured for secure cross-origin requests
-
-### System Architecture
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│                        Frontend Layer                        │
-│  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐   │
-│  │  Auth UI │  │ Document │  │   Chat   │  │  Reports │   │
-│  │          │  │ Manager  │  │Interface │  │ Generator│   │
-│  └──────────┘  └──────────┘  └──────────┘  └──────────┘   │
-└─────────────────────────────────────────────────────────────┘
-                            ▼
-┌─────────────────────────────────────────────────────────────┐
-│                      FastAPI Backend                         │
-│  ┌──────────────────────────────────────────────────────┐   │
-│  │              Authentication Middleware                │   │
-│  │         (Google OAuth 2.0 + JWT Validation)          │   │
-│  └──────────────────────────────────────────────────────┘   │
-│  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐   │
-│  │   RAG    │  │ Document │  │  Vector  │  │  Report  │   │
-│  │  Engine  │  │ Processor│  │  Search  │  │ Generator│   │
-│  └──────────┘  └──────────┘  └──────────┘  └──────────┘   │
-└─────────────────────────────────────────────────────────────┘
-                            ▼
-┌─────────────────────────────────────────────────────────────┐
-│                      Data Layer                              │
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐      │
-│  │   ChromaDB   │  │  Embedding   │  │   Document   │      │
-│  │ (Vector DB)  │  │    Cache     │  │   Storage    │      │
-│  └──────────────┘  └──────────────┘  └──────────────┘      │
-└─────────────────────────────────────────────────────────────┘
-```
-
----
-
-## 🚀 Installation
-
-### Prerequisites
-- Python 3.9 or higher
-- Node.js 16+ (for development tools)
-- Google Cloud Project with OAuth 2.0 credentials
-- Google Gemini API key
-
-### Backend Setup
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/sarthi-astra.git
-   cd sarthi-astra
-   ```
-
-2. **Set up Python virtual environment**
-   ```bash
-   cd backend
-   python -m venv env
-   
-   # On Windows
-   .\env\Scripts\activate
-   
-   # On Linux/Mac
-   source env/bin/activate
-   ```
-
-3. **Install dependencies**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. **Configure environment variables**
-   
-   Create a `.env` file in the `backend` directory:
-   ```env
-   # Google OAuth 2.0
-   GOOGLE_CLIENT_ID=your_google_client_id
-   GOOGLE_CLIENT_SECRET=your_google_client_secret
-   
-   # Google Gemini API
-   GEMINI_API_KEY=your_gemini_api_key
-   
-   # JWT Configuration
-   JWT_SECRET_KEY=your_secure_random_secret_key
-   JWT_ALGORITHM=HS256
-   JWT_EXPIRATION_HOURS=24
-   
-   # Application Settings
-   ALLOWED_ORIGINS=http://localhost:3000,http://localhost:8000
-   MAX_UPLOAD_SIZE=52428800  # 50MB
-   ```
-
-5. **Set up Google Service Account**
-   
-   Place your `service_account.json` file in the `backend` directory.
-
-6. **Run the backend server**
-   ```bash
-   uvicorn main:app --reload --host 0.0.0.0 --port 8000
-   ```
-
-### Frontend Setup
-
-1. **Navigate to frontend directory**
-   ```bash
-   cd ../frontend
-   ```
-
-2. **Serve the frontend**
-   
-   The frontend is served by the FastAPI backend. Access it at:
-   ```
-   http://localhost:8000
-   ```
-
-### Docker Deployment (Optional)
-
+### 1. Backend Setup
 ```bash
-# Build the Docker image
-docker build -t sarthi-astra .
-
-# Run the container
-docker run -p 8000:8000 --env-file backend/.env sarthi-astra
+cd backend
+python -m venv venv
+source venv/bin/activate # or .\venv\Scripts\activate on Windows
+pip install -r requirements.txt
+# Set your .env with GOOGLE_API_KEY and OAUTH credentials
+python main.py
 ```
 
----
-
-## 📖 Usage
-
-### Getting Started
-
-1. **Login**
-   - Navigate to `http://localhost:8000`
-   - Click "Sign in with Google"
-   - Authorize the application
-
-2. **Create a Space**
-   - Click "+ Create new" on the dashboard
-   - Enter a space title (e.g., "Metro Project Documents")
-   - Click "Create"
-
-3. **Upload Documents**
-   - Click "Add" or drag and drop files
-   - Supported formats: PDF, DOCX, TXT, MD, MP3, MP4
-   - Wait for processing to complete
-
-4. **Start Chatting**
-   - Type your question in the chat input
-   - Receive AI-powered answers based on your documents
-   - View source references for transparency
-
-### Advanced Features
-
-#### Generate Intelligence Reports
-1. Click "Intelligence Report" in the Workspace panel
-2. Select report type (Executive Brief, Safety Protocol, etc.)
-3. Choose language (English, Hindi, Marathi, etc.)
-4. AI generates a comprehensive report
-5. Print or export the report
-
-#### Collaborate with Teams
-1. Click "TeamSpaces" in the header
-2. Create a new group or join existing one
-3. Add members via email or invite code
-4. Share documents and chat in real-time
-
-#### Multi-Language Support
-1. Click Settings → Preferences
-2. Select your preferred language
-3. Interface and AI responses adapt automatically
-
----
-
-## 🔒 Security
-
-### Authentication Flow
-1. User initiates Google OAuth 2.0 login
-2. Backend validates OAuth token with Google
-3. JWT token issued with user claims
-4. All subsequent requests include JWT in headers
-5. Backend validates JWT on each request
-
-### Data Protection
-- **Encryption at Rest**: All stored documents are encrypted
-- **Encryption in Transit**: TLS/SSL for all communications
-- **Access Control**: Document-level permissions
-- **Audit Logging**: All actions logged with timestamps
-- **Session Management**: Automatic timeout and token refresh
-
-### Compliance
-- **GDPR Ready**: Data privacy controls and user consent
-- **SOC 2 Aligned**: Security controls and monitoring
-- **Government Standards**: Designed for classified environments
-
----
-
-## 📊 Project Status
-
-### Current Progress: ~85% Complete
-
-#### ✅ Completed
-- [x] Core RAG pipeline implementation
-- [x] Google OAuth 2.0 authentication
-- [x] JWT-based authorization
-- [x] Document upload and processing
-- [x] Multi-format document support
-- [x] Vector database integration (ChromaDB)
-- [x] Real-time chat interface
-- [x] Intelligence report generation
-- [x] TeamSpaces collaboration
-- [x] Multi-language support
-- [x] Dark/Light mode themes
-- [x] Responsive design
-
-#### 🔄 In Progress
-- [ ] UI refinements and polish
-- [ ] Backend performance optimizations
-- [ ] Advanced caching strategies
-- [ ] Deployment configurations
-- [ ] Comprehensive testing suite
-
-#### ⏭️ Planned
-- [ ] Mobile application (iOS/Android)
-- [ ] Advanced analytics dashboard
-- [ ] Custom AI model fine-tuning
-- [ ] Integration with government databases
-- [ ] Offline-first architecture
-- [ ] Advanced role-based permissions
-
----
-
-## 🛣️ Roadmap
-
-### Q1 2026
-- Complete UI refinements
-- Optimize backend performance
-- Deploy to staging environment
-- Comprehensive security audit
-
-### Q2 2026
-- Production deployment for pilot users
-- Mobile app development
-- Advanced analytics features
-- Custom model training
-
-### Q3 2026
-- Scale to multiple government departments
-- Integration with existing systems
-- Advanced compliance features
-- Performance monitoring dashboard
-
-### Q4 2026
-- Full-scale deployment
-- Advanced AI capabilities
-- Multi-region support
-- Enterprise features
-
----
-
-## 🤝 Contributing
-
-This is a proprietary project designed for government and mission-critical use cases. Contributions are currently limited to authorized team members.
-
-For inquiries about collaboration or deployment, please contact the project maintainers.
-
----
-
-## 📄 License
-
-This project is proprietary and confidential. Unauthorized copying, distribution, or use is strictly prohibited.
-
-© 2026 Sarthi Astra. All rights reserved.
-
----
-
-## 👥 Team
-
-**Project Lead**: [Your Name]
-
-**Core Contributors**:
-- Backend Development
-- Frontend Development
-- AI/ML Engineering
-- Security Engineering
-- DevOps
-
----
-
-## 📞 Contact & Support
-
-For questions, support, or deployment inquiries:
-
-- **Email**: support@sarthiastra.gov.in
-- **Documentation**: [docs.sarthiastra.gov.in](https://docs.sarthiastra.gov.in)
-- **Issues**: Internal issue tracker
-
----
-
-## 🙏 Acknowledgments
-
-- Built for government operations and infrastructure environments
-- Designed with security and privacy as top priorities
-- Focused on real-world usability and responsible AI adoption
+### 2. Frontend Access
+The frontend is served directly by the FastAPI backend. Navigate to:
+`http://localhost:8000`
 
 ---
 
 <div align="center">
 
-**Sarthi Astra** - Empowering Government Decision-Making with Secure AI
+**Sarthi Astra** - *Empowering Governance with Secure Intelligence*
 
-Made with ❤️ for a safer, smarter future
+Made with ❤️ for a smarter, safer future.
 
 </div>
